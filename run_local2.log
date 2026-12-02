@@ -1,0 +1,8 @@
+jitc_llvm_init(): LLVM API initialization failed ..
+[info] sionna=unknown
+[info] 场景=simple_street_canyon, 频率=3.50 GHz
+[ok] path_gain shape=(1, 10, 10), 范围=4.542e-10 ~ 3.310e-07
+[warn] 采样失败（不影响主输出）: not enough values to unpack (expected 3, got 2)
+[ok] 覆盖图已保存 radio_map.png
+[warn] CIR 计算跳过: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (2,) + inhomogeneous part.
+[done] 输出目录: C:\Users\ROG\WorkBuddy\2026-11-29-19-06-09\sionna_local_test
